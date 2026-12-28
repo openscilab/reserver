@@ -3,4 +3,4 @@ wheel==0.48.0
 setuptools==84.2.1
 build==1.6.1
 twine==7.0.0
-chardet==7.7.0
+chardet==7.8.0
